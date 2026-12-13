@@ -6,3 +6,6 @@
 
 <h1>My Experience:</h1>
 <img src="https://skillicons.dev/icons?i=html,css,js,react,py,django,vscode&theme=light&perline=6" alt="My Experience"/>
+
+<h1>My Social Media:</h1>
+<a><img src="https://skillicons.dev/icons?i=instagram"/></a>

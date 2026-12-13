@@ -8,4 +8,4 @@
 <img src="https://skillicons.dev/icons?i=html,css,js,react,py,django,vscode&theme=light&perline=6" alt="My Experience"/>
 
 <h1>My Social Media:</h1>
-<a><img src="https://skillicons.dev/icons?i=instagram"/></a>
+<a src=""><img src="https://skillicons.dev/icons?i=instagram" alt="My Instagram"/></a>

@@ -5,4 +5,4 @@
 </div>
 
 <h1>My Experience:</h1>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,py,django,vscode&theme=light&perline=3" alt="My Experience"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,py,django,vscode&theme=light&perline=4" alt="My Experience"/>

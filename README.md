@@ -12,7 +12,7 @@
 [![Instagram](https://ziadoua.github.io/m3-Markdown-Badges/badges/Instagram/instagram1.svg)](https://instagram.com/sobhan_coder) [![Gmail](https://ziadoua.github.io/m3-Markdown-Badges/badges/Gmail/gmail1.svg)](mailto:sobhan.alaei.dev@gmail.com) 
 
 # 💻 My Expriences:
-![CSS3](https://ziadoua.github.io/m3-Markdown-Badges/badges/CSS/css1.svg) ![HTML5](https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html1.svg) ![Bootstrap](https://ziadoua.github.io/m3-Markdown-Badges/badges/Bootstrap/bootstrap1.svg) ![JavaScript](https://ziadoua.github.io/m3-Markdown-Badges/badges/Javascript/javascript1.svg) ![React](https://ziadoua.github.io/m3-Markdown-Badges/badges/React/react1.svg) ![Python](https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python1.svg) ![Django](https://ziadoua.github.io/m3-Markdown-Badges/badges/Django/django1.svg)
+![HTML5](https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html1.svg) ![CSS3](https://ziadoua.github.io/m3-Markdown-Badges/badges/CSS/css1.svg) ![JavaScript](https://ziadoua.github.io/m3-Markdown-Badges/badges/Javascript/javascript1.svg) ![Bootstrap](https://ziadoua.github.io/m3-Markdown-Badges/badges/Bootstrap/bootstrap1.svg) ![React](https://ziadoua.github.io/m3-Markdown-Badges/badges/React/react1.svg) ![Python](https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python1.svg) ![Django](https://ziadoua.github.io/m3-Markdown-Badges/badges/Django/django1.svg)
 # 📊 My GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=SobhanCoder&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=SobhanCoder&theme=dark&hide_border=false)<br/>

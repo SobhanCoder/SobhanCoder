@@ -1,5 +1,5 @@
 # 💫 About Me:
-Aspiring Full-Stack Developer💻
+Aspiring Full-Stack Developer | Learning Python & Web Development | Building projects and growing every day 🚀
 
 
 ## 🌐 My Social Networks:

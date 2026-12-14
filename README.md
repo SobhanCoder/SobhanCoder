@@ -11,6 +11,3 @@ Aspiring Full-Stack Developer | Learning Python & Web Development | Building pro
 ![](https://github-readme-stats.shion.dev/api?username=SobhanCoder&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=SobhanCoder&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=SobhanCoder&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 My GitHub Trophies:
-![](https://github-profile-trophy.vercel.app/?username=SobhanCoder&theme=shadow_blue&no-frame=false&no-bg=true&margin-w=4)

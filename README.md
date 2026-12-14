@@ -1,6 +1,10 @@
-# 💫 About Me:
-Aspiring Full-Stack Developer | Learning Python & Web Development | Building projects and growing every day 🚀
-
+<div align="center">
+  <img src="#" alt="My Logo"/>
+</div>
+<h1 align="center">Sobhan Alaei</h1>
+<div align="center">
+  <h4>Aspiring Full-Stack Developer | Learning Python & Web Development | Building projects and growing every day 🚀</h4>
+</div>
 
 ## 🌐 My Social Networks:
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sobhan_coder) [![email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sobhan.alaei.dev@gmail.com) 

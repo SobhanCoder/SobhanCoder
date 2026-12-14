@@ -5,7 +5,7 @@
 <div align="center">
 <h1>Sobhan Alaei</h1>
   
-<h4>Aspiring Full-Stack Developer | Learning Python & Web Development | Building projects and growing every day 🚀</h4>
+<h4>Aspiring Full-Stack Developer <span color="#38bdf8">|</span> Learning Python & Web Development <span color="#38bdf8">|</span> Building projects and growing every day 🚀</h4>
 </div>
 
 ## 🌐 My Social Networks:

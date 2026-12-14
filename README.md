@@ -1,9 +1,11 @@
 <div align="center">
   <img src="#" alt="My Logo"/>
 </div>
-<h1 align="center">Sobhan Alaei</h1>
+
 <div align="center">
-  <h4>Aspiring Full-Stack Developer | Learning Python & Web Development | Building projects and growing every day 🚀</h4>
+<h1>Sobhan Alaei</h1>
+  
+<h4>Aspiring Full-Stack Developer | Learning Python & Web Development | Building projects and growing every day 🚀</h4>
 </div>
 
 ## 🌐 My Social Networks:

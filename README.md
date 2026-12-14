@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="#" alt="My Logo"/>
+  <img src="./Logo.ico" alt="My Logo" width="200px"/>
 </div>
 
 <div align="center">
